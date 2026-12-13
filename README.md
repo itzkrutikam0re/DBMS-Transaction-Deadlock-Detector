@@ -79,3 +79,4 @@ This is a learning simulator, not a production database engine. It uses
 in-memory data, exclusive locks, and a simplified transaction log. A real DBMS
 also needs durable log storage, checkpoints, isolation-level rules, and more
 advanced recovery handling.
+##transaction tester 2.png
